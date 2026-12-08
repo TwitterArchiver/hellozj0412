@@ -1,0 +1,186 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127793519867936769"
+      ]
+    },
+    "author_id": "1801298330624135170",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2127793547915239467",
+    "created_at": "2026-12-01T15:54:48.000Z",
+    "display_text_range": [
+      0,
+      90
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T16:54:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127793547915239467"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/iq7Fjdi8SW",
+          "end": 114,
+          "expanded_url": "https://x.com/hellozj0412/status/2127793547915239467/photo/1",
+          "media_key": "3_2127793519867936769",
+          "start": 91,
+          "url": "https://t.co/iq7Fjdi8SW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127793547915239467",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2127793519867936769"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "清炖的牛肋条在电饭煲里一直温着，不敢想明天拿出来会有多好吃，每天就这样清淡饮食，减脂增肌，自己做饭好舒服啊，就是好馋明天的饭呜呜呜\n晚上做了double蛋白质之饭\n鸡腿肉呀米呀米啊 https://t.co/iq7Fjdi8SW"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2127793519867936769",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYdw7ssbQAETdU2.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127793519867936769"
+          ]
+        },
+        "author_id": "1801298330624135170",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2127793547915239467",
+        "created_at": "2026-12-01T15:54:48.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T16:54:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127793547915239467"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/iq7Fjdi8SW",
+              "end": 114,
+              "expanded_url": "https://x.com/hellozj0412/status/2127793547915239467/photo/1",
+              "media_key": "3_2127793519867936769",
+              "start": 91,
+              "url": "https://t.co/iq7Fjdi8SW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127793547915239467",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127793519867936769"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "清炖的牛肋条在电饭煲里一直温着，不敢想明天拿出来会有多好吃，每天就这样清淡饮食，减脂增肌，自己做饭好舒服啊，就是好馋明天的饭呜呜呜\n晚上做了double蛋白质之饭\n鸡腿肉呀米呀米啊 https://t.co/iq7Fjdi8SW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-06-13T16:59:35.000Z",
+        "description": "人类只是我的兼职",
+        "id": "1801298330624135170",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127793547915239467",
+        "name": "碎碎念生成器",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1801298330624135170/1728453115",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907360928099696640/Ec5iwrMA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 155,
+          "following_count": 112,
+          "like_count": 6275,
+          "listed_count": 0,
+          "media_count": 217,
+          "tweet_count": 2323
+        },
+        "url": "",
+        "username": "hellozj0412",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

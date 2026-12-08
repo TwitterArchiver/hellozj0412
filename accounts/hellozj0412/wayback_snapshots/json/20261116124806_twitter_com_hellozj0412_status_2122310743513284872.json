@@ -1,0 +1,186 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122310700874027008"
+      ]
+    },
+    "author_id": "1801298330624135170",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2122310743513284872",
+    "created_at": "2026-11-16T12:48:06.000Z",
+    "display_text_range": [
+      0,
+      1
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T13:48:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122310743513284872"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/XrN0XZ1LCR",
+          "end": 25,
+          "expanded_url": "https://x.com/hellozj0412/status/2122310743513284872/photo/1",
+          "media_key": "3_2122310700874027008",
+          "start": 2,
+          "url": "https://t.co/XrN0XZ1LCR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122310743513284872",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2122310700874027008"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "😋 https://t.co/XrN0XZ1LCR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1512,
+        "media_key": "3_2122310700874027008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXP2VoSbUAAblfE.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122310700874027008"
+          ]
+        },
+        "author_id": "1801298330624135170",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2122310743513284872",
+        "created_at": "2026-11-16T12:48:06.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T13:48:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122310743513284872"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XrN0XZ1LCR",
+              "end": 25,
+              "expanded_url": "https://x.com/hellozj0412/status/2122310743513284872/photo/1",
+              "media_key": "3_2122310700874027008",
+              "start": 2,
+              "url": "https://t.co/XrN0XZ1LCR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122310743513284872",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2122310700874027008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "😋 https://t.co/XrN0XZ1LCR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-06-13T16:59:35.000Z",
+        "description": "人类只是我的兼职",
+        "id": "1801298330624135170",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122310743513284872",
+        "name": "碎碎念生成器",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1801298330624135170/1728453115",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907360928099696640/Ec5iwrMA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 151,
+          "following_count": 111,
+          "like_count": 6150,
+          "listed_count": 1,
+          "media_count": 208,
+          "tweet_count": 2276
+        },
+        "url": "",
+        "username": "hellozj0412",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

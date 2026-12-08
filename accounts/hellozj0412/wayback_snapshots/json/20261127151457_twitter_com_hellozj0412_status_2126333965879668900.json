@@ -1,0 +1,200 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1801298330624135170",
+    "conversation_id": "2126333965879668900",
+    "created_at": "2026-11-27T15:14:57.000Z",
+    "display_text_range": [
+      0,
+      111
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T16:14:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126333965879668900"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1666204692425105447",
+          "start": 3,
+          "username": "dertpare"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126333965879668900",
+    "lang": "tr",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 572
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125981341346848855",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @dertpare: bence insanlar bütün kıs boyunca hayatlarının askıyla yatakta sarmas dolas yatmak icin yaratılmıs"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1801298330624135170",
+        "conversation_id": "2126333965879668900",
+        "created_at": "2026-11-27T15:14:57.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T16:14:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126333965879668900"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1666204692425105447",
+              "start": 3,
+              "username": "dertpare"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126333965879668900",
+        "lang": "tr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 572
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125981341346848855",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @dertpare: bence insanlar bütün kıs boyunca hayatlarının askıyla yatakta sarmas dolas yatmak icin yaratılmıs"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1666204692425105447",
+        "conversation_id": "2125981341346848855",
+        "created_at": "2026-11-26T15:53:45.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T16:53:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125981341346848855"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125981341346848855",
+        "lang": "tr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 299,
+          "impression_count": 79800,
+          "like_count": 7571,
+          "quote_count": 12,
+          "reply_count": 4,
+          "retweet_count": 572
+        },
+        "reply_settings": "everyone",
+        "text": "bence insanlar bütün kıs boyunca hayatlarının askıyla yatakta sarmas dolas yatmak icin yaratılmıs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-06-13T16:59:35.000Z",
+        "description": "人类只是我的兼职",
+        "id": "1801298330624135170",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126333965879668900",
+        "name": "碎碎念生成器",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1801298330624135170/1728453115",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907360928099696640/Ec5iwrMA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 151,
+          "following_count": 112,
+          "like_count": 6257,
+          "listed_count": 1,
+          "media_count": 216,
+          "tweet_count": 2310
+        },
+        "url": "",
+        "username": "hellozj0412",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-06T22:06:16.000Z",
+        "description": "kadınlar ve kediler",
+        "id": "1666204692425105447",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126243445769458073",
+        "name": "deniz",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1666204692425105447/1793707261",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124530167682924545/afv79qQp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2480,
+          "following_count": 249,
+          "like_count": 3250,
+          "listed_count": 1,
+          "media_count": 1,
+          "tweet_count": 66
+        },
+        "url": "",
+        "username": "dertpare",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

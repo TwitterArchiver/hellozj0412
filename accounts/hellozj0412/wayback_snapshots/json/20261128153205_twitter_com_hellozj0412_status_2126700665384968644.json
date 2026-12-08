@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1801298330624135170",
+    "conversation_id": "2123257801762013511",
+    "created_at": "2026-11-28T15:32:05.000Z",
+    "display_text_range": [
+      9,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T16:32:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126700665384968644"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1829588595315003392",
+          "start": 0,
+          "username": "yi4eert"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126700665384968644",
+    "in_reply_to_user_id": "1829588595315003392",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123257801762013511",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yi4eert 这家我也买了！粉色小狗的，好穿好穿"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 990,
+        "media_key": "3_2123257791611817984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXdTtkOaUAAKoJw.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1801298330624135170",
+        "conversation_id": "2123257801762013511",
+        "created_at": "2026-11-28T15:32:05.000Z",
+        "display_text_range": [
+          9,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T16:32:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126700665384968644"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1829588595315003392",
+              "start": 0,
+              "username": "yi4eert"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126700665384968644",
+        "in_reply_to_user_id": "1829588595315003392",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123257801762013511",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yi4eert 这家我也买了！粉色小狗的，好穿好穿"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123257791611817984"
+          ]
+        },
+        "author_id": "1829588595315003392",
+        "conversation_id": "2123257801762013511",
+        "created_at": "2026-11-19T03:31:22.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T04:31:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123257801762013511"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/i2X2cxCPcQ",
+              "end": 23,
+              "expanded_url": "https://x.com/yi4eert/status/2123257801762013511/photo/1",
+              "media_key": "3_2123257791611817984",
+              "start": 0,
+              "url": "https://t.co/i2X2cxCPcQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123257801762013511",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2123257791611817984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1368,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/i2X2cxCPcQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-06-13T16:59:35.000Z",
+        "description": "人类只是我的兼职",
+        "id": "1801298330624135170",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126700665384968644",
+        "name": "碎碎念生成器",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1801298330624135170/1728453115",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907360928099696640/Ec5iwrMA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 154,
+          "following_count": 112,
+          "like_count": 6271,
+          "listed_count": 1,
+          "media_count": 216,
+          "tweet_count": 2320
+        },
+        "url": "",
+        "username": "hellozj0412",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-30T18:35:06.000Z",
+        "description": "infp /成分复杂/想发什么发什么/不被定义看感觉/存在即合理 内容🈲二改 谢谢每一个你的喜欢",
+        "id": "1829588595315003392",
+        "is_identity_verified": false,
+        "location": "好好生活 睡个好觉",
+        "most_recent_tweet_id": "2126570620389572769",
+        "name": "nrel",
+        "pinned_tweet_id": "1868830180405657611",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1829588595315003392/1729750098",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1829588858989625374/-UECBccc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11110,
+          "following_count": 7,
+          "like_count": 1875,
+          "listed_count": 11,
+          "media_count": 442,
+          "tweet_count": 2463
+        },
+        "url": "",
+        "username": "yi4eert",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

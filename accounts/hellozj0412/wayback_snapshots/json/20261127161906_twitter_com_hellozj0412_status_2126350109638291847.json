@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1801298330624135170",
+    "conversation_id": "2126328257188635039",
+    "created_at": "2026-11-27T16:19:06.000Z",
+    "display_text_range": [
+      12,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T17:19:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126350109638291847"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2068639140472569856",
+          "start": 0,
+          "username": "Aqua_mumxx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126350109638291847",
+    "in_reply_to_user_id": "2068639140472569856",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126336394071310351",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Aqua_mumxx 哎我去，我刷到过，但是我现在没法高频率吃所以试图找人和我一起消耗哈哈哈"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1801298330624135170",
+        "conversation_id": "2126328257188635039",
+        "created_at": "2026-11-27T16:19:06.000Z",
+        "display_text_range": [
+          12,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T17:19:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126350109638291847"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2068639140472569856",
+              "start": 0,
+              "username": "Aqua_mumxx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126350109638291847",
+        "in_reply_to_user_id": "2068639140472569856",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126336394071310351",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Aqua_mumxx 哎我去，我刷到过，但是我现在没法高频率吃所以试图找人和我一起消耗哈哈哈"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2068639140472569856",
+        "conversation_id": "2126328257188635039",
+        "created_at": "2026-11-27T15:24:36.000Z",
+        "display_text_range": [
+          13,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T16:24:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126336394071310351"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1801298330624135170",
+              "start": 0,
+              "username": "hellozj0412"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126336394071310351",
+        "in_reply_to_user_id": "1801298330624135170",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126328257188635039",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hellozj0412 让我想起了一个买了一冰箱木薯但吃不完的博主"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-06-13T16:59:35.000Z",
+        "description": "人类只是我的兼职",
+        "id": "1801298330624135170",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126350109638291847",
+        "name": "碎碎念生成器",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1801298330624135170/1728453115",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907360928099696640/Ec5iwrMA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 151,
+          "following_count": 112,
+          "like_count": 6255,
+          "listed_count": 1,
+          "media_count": 216,
+          "tweet_count": 2311
+        },
+        "url": "",
+        "username": "hellozj0412",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-21T10:18:44.000Z",
+        "description": "大淡若浓\n\n匿名提问箱 https://t.co/BncsVUe3x0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/rubirubi0937/p…",
+                "end": 35,
+                "expanded_url": "https://ngl.link/rubirubi0937/pix",
+                "start": 12,
+                "url": "https://t.co/BncsVUe3x0"
+              }
+            ]
+          }
+        },
+        "id": "2068639140472569856",
+        "is_identity_verified": false,
+        "location": "300m",
+        "most_recent_tweet_id": "2126339918880489877",
+        "name": "麦香芋Pro",
+        "pinned_tweet_id": "2115525716393750714",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2068639140472569856/1792870378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124333854144208896/DaeAUm-w_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 138,
+          "following_count": 96,
+          "like_count": 6304,
+          "listed_count": 0,
+          "media_count": 295,
+          "tweet_count": 3791
+        },
+        "url": "",
+        "username": "Aqua_mumxx",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

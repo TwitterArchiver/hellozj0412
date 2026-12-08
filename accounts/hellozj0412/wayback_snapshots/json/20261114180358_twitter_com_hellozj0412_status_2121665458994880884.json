@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1801298330624135170",
+    "conversation_id": "2121665458994880884",
+    "created_at": "2026-11-14T18:03:58.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T19:03:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121665458994880884"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/pate_cumbia_/s…",
+          "end": 31,
+          "expanded_url": "https://twitter.com/pate_cumbia_/status/2121411498929004628",
+          "start": 8,
+          "url": "https://t.co/dEJX94YpSU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121665458994880884",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121411498929004628",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "墓志铭碑录借鉴 https://t.co/dEJX94YpSU"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1801298330624135170",
+        "conversation_id": "2121665458994880884",
+        "created_at": "2026-11-14T18:03:58.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T19:03:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121665458994880884"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/pate_cumbia_/s…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/pate_cumbia_/status/2121411498929004628",
+              "start": 8,
+              "url": "https://t.co/dEJX94YpSU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121665458994880884",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121411498929004628",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "墓志铭碑录借鉴 https://t.co/dEJX94YpSU"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1387521300722225153",
+        "conversation_id": "2121411498929004628",
+        "created_at": "2026-11-14T01:14:49.000Z",
+        "display_text_range": [
+          0,
+          213
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T02:14:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121411498929004628"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121411498929004628",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2504,
+          "impression_count": 148274,
+          "like_count": 13840,
+          "quote_count": 49,
+          "reply_count": 10,
+          "retweet_count": 1668
+        },
+        "reply_settings": "everyone",
+        "text": "vi en una dedicatoria de tesis algo que decía, y me proyecté \n\n “a las relaciones cercanas y lejanas, a las viejas y a las nuevas, a las que ya no puedo llamar amigas y a las que espero encontrar el día de mañana”"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-06-13T16:59:35.000Z",
+        "description": "人类只是我的兼职",
+        "id": "1801298330624135170",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121665458994880884",
+        "name": "碎碎念生成器",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1801298330624135170/1728453115",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907360928099696640/Ec5iwrMA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 151,
+          "following_count": 111,
+          "like_count": 6142,
+          "listed_count": 1,
+          "media_count": 206,
+          "tweet_count": 2266
+        },
+        "url": "",
+        "username": "hellozj0412",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-04-28T23:12:10.000Z",
+        "description": "par de pensamientos por ahí",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/sham_peroporfa…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/sham_peroporfavor_?igsh=c3Yzc3JkNWh0MnR6&utm_source=qr",
+                "start": 0,
+                "url": "https://t.co/toXg4X3Rut"
+              }
+            ]
+          }
+        },
+        "id": "1387521300722225153",
+        "is_identity_verified": false,
+        "location": "Bogotá, D.C., Colombia",
+        "most_recent_tweet_id": "2121624983537353115",
+        "name": "sham",
+        "pinned_tweet_id": "1848855021854839113",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1387521300722225153/1722674855",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103613884317708288/M4KIDZZ-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1153,
+          "following_count": 2621,
+          "like_count": 58379,
+          "listed_count": 0,
+          "media_count": 464,
+          "tweet_count": 6444
+        },
+        "url": "https://t.co/toXg4X3Rut",
+        "username": "pate_cumbia_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

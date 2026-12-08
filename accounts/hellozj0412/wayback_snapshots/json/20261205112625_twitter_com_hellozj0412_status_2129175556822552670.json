@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1801298330624135170",
+    "conversation_id": "2128779557637386348",
+    "created_at": "2026-12-05T11:26:25.000Z",
+    "display_text_range": [
+      17,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T12:26:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129175556822552670"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1812543033419993088",
+          "start": 0,
+          "username": "shangbuliaowang"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129175556822552670",
+    "in_reply_to_user_id": "1812543033419993088",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128779557637386348",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@shangbuliaowang 我吃"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1261,
+        "media_key": "3_2128779554386817024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYrxudhXMAANqhm.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1801298330624135170",
+        "conversation_id": "2128779557637386348",
+        "created_at": "2026-12-05T11:26:25.000Z",
+        "display_text_range": [
+          17,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T12:26:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129175556822552670"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1812543033419993088",
+              "start": 0,
+              "username": "shangbuliaowang"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129175556822552670",
+        "in_reply_to_user_id": "1812543033419993088",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128779557637386348",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@shangbuliaowang 我吃"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128779554386817024"
+          ]
+        },
+        "author_id": "1812543033419993088",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2128779557637386348",
+        "created_at": "2026-12-04T09:12:52.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T10:12:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128779557637386348"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3ZkRdvLb1n",
+              "end": 36,
+              "expanded_url": "https://x.com/shangbuliaowang/status/2128779557637386348/photo/1",
+              "media_key": "3_2128779554386817024",
+              "start": 13,
+              "url": "https://t.co/3ZkRdvLb1n"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128779557637386348",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128779554386817024"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 4953,
+          "like_count": 198,
+          "quote_count": 0,
+          "reply_count": 45,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有人说像狗饭(＞人＜;) https://t.co/3ZkRdvLb1n"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-06-13T16:59:35.000Z",
+        "description": "人类只是我的兼职",
+        "id": "1801298330624135170",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129175556822552670",
+        "name": "碎碎念生成器",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1801298330624135170/1728453115",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907360928099696640/Ec5iwrMA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 174,
+          "following_count": 112,
+          "like_count": 6294,
+          "listed_count": 0,
+          "media_count": 222,
+          "tweet_count": 2352
+        },
+        "url": "",
+        "username": "hellozj0412",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-14T17:42:16.000Z",
+        "description": "有空再相爱吧",
+        "id": "1812543033419993088",
+        "is_identity_verified": false,
+        "location": "🛏️",
+        "most_recent_tweet_id": "2129052163410428160",
+        "name": "上网2.0",
+        "pinned_tweet_id": "1813499188140736686",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1812543033419993088/1764735635",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042001913290321922/Oem_QrO1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3087,
+          "following_count": 193,
+          "like_count": 4767,
+          "listed_count": 3,
+          "media_count": 717,
+          "tweet_count": 1866
+        },
+        "url": "",
+        "username": "shangbuliaowang",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

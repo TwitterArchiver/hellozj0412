@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1801298330624135170",
+    "conversation_id": "2121921229510902172",
+    "created_at": "2026-11-15T11:00:19.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T12:00:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121921229510902172"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/bei_haishui/st…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/bei_haishui/status/2121249761923657806",
+          "start": 5,
+          "url": "https://t.co/tL7nV4veVS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121921229510902172",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121249761923657806",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "笑不停了 https://t.co/tL7nV4veVS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 829,
+        "media_key": "3_2121249752494788608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAxaTlWUAACbGI.jpg",
+        "width": 837
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1801298330624135170",
+        "conversation_id": "2121921229510902172",
+        "created_at": "2026-11-15T11:00:19.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T12:00:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121921229510902172"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/bei_haishui/st…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/bei_haishui/status/2121249761923657806",
+              "start": 5,
+              "url": "https://t.co/tL7nV4veVS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121921229510902172",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121249761923657806",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "笑不停了 https://t.co/tL7nV4veVS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121249752494788608"
+          ]
+        },
+        "author_id": "1862557266890956800",
+        "conversation_id": "2121249761923657806",
+        "created_at": "2026-11-13T14:32:08.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T15:32:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121249761923657806"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/OP3k8qgMcd",
+              "end": 38,
+              "expanded_url": "https://x.com/bei_haishui/status/2121249761923657806/photo/1",
+              "media_key": "3_2121249752494788608",
+              "start": 15,
+              "url": "https://t.co/OP3k8qgMcd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121249761923657806",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121249752494788608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 54,
+          "impression_count": 83359,
+          "like_count": 2640,
+          "quote_count": 23,
+          "reply_count": 108,
+          "retweet_count": 87
+        },
+        "reply_settings": "everyone",
+        "text": "当有人试图调情belike： https://t.co/OP3k8qgMcd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-06-13T16:59:35.000Z",
+        "description": "人类只是我的兼职",
+        "id": "1801298330624135170",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121921229510902172",
+        "name": "碎碎念生成器",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1801298330624135170/1728453115",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907360928099696640/Ec5iwrMA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 151,
+          "following_count": 111,
+          "like_count": 6144,
+          "listed_count": 1,
+          "media_count": 207,
+          "tweet_count": 2274
+        },
+        "url": "",
+        "username": "hellozj0412",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-29T18:00:42.000Z",
+        "description": "依赖一个人像是止咳水",
+        "id": "1862557266890956800",
+        "is_identity_verified": false,
+        "location": "🚪88",
+        "most_recent_tweet_id": "2121660387590635541",
+        "name": "cuppop",
+        "pinned_tweet_id": "2119422810095280362",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1862557266890956800/1763103526",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120229501053337600/Tnv0JkOD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9553,
+          "following_count": 373,
+          "like_count": 61148,
+          "listed_count": 8,
+          "media_count": 288,
+          "tweet_count": 7277
+        },
+        "url": "",
+        "username": "bei_haishui",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

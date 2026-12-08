@@ -1,0 +1,333 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1801298330624135170",
+    "conversation_id": "2127461832390828286",
+    "created_at": "2026-12-01T06:03:15.000Z",
+    "display_text_range": [
+      13,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T07:03:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127644678715744474"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1813515827997712384",
+          "start": 0,
+          "username": "ntmcglnzbzd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127644678715744474",
+    "in_reply_to_user_id": "1813515827997712384",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127461832390828286",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ntmcglnzbzd 好舒服的环境啊"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2127461809309544448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYZDPmka8AAL7zr.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127461809313710080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYZDPmlagAAOJGu.jpg",
+        "width": 1366
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127461809313677312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYZDPmlaAAAiHiX.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127461809317888001",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYZDPmmaQAEW-6a.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127461809347231744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYZDPmtaAAAEF2t.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127461809309487104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYZDPmkaEAA1iuN.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1801298330624135170",
+        "conversation_id": "2127461832390828286",
+        "created_at": "2026-12-01T06:03:15.000Z",
+        "display_text_range": [
+          13,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T07:03:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127644678715744474"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1813515827997712384",
+              "start": 0,
+              "username": "ntmcglnzbzd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127644678715744474",
+        "in_reply_to_user_id": "1813515827997712384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127461832390828286",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ntmcglnzbzd 好舒服的环境啊"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127461809309544448",
+            "3_2127461809313710080",
+            "3_2127461809313677312",
+            "3_2127461809317888001",
+            "3_2127461809347231744",
+            "3_2127461809309487104"
+          ]
+        },
+        "author_id": "1813515827997712384",
+        "conversation_id": "2127461832390828286",
+        "created_at": "2026-11-30T17:56:41.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T18:56:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127461832390828286"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Prjs7OtqbE",
+              "end": 31,
+              "expanded_url": "https://x.com/ntmcglnzbzd/status/2127461832390828286/photo/1",
+              "media_key": "3_2127461809309544448",
+              "start": 8,
+              "url": "https://t.co/Prjs7OtqbE"
+            },
+            {
+              "display_url": "pic.x.com/Prjs7OtqbE",
+              "end": 31,
+              "expanded_url": "https://x.com/ntmcglnzbzd/status/2127461832390828286/photo/2",
+              "media_key": "3_2127461809313710080",
+              "start": 8,
+              "url": "https://t.co/Prjs7OtqbE"
+            },
+            {
+              "display_url": "pic.x.com/Prjs7OtqbE",
+              "end": 31,
+              "expanded_url": "https://x.com/ntmcglnzbzd/status/2127461832390828286/photo/3",
+              "media_key": "3_2127461809313677312",
+              "start": 8,
+              "url": "https://t.co/Prjs7OtqbE"
+            },
+            {
+              "display_url": "pic.x.com/Prjs7OtqbE",
+              "end": 31,
+              "expanded_url": "https://x.com/ntmcglnzbzd/status/2127461832390828286/photo/4",
+              "media_key": "3_2127461809317888001",
+              "start": 8,
+              "url": "https://t.co/Prjs7OtqbE"
+            },
+            {
+              "display_url": "pic.x.com/Prjs7OtqbE",
+              "end": 31,
+              "expanded_url": "https://x.com/ntmcglnzbzd/status/2127461832390828286/photo/5",
+              "media_key": "3_2127461809347231744",
+              "start": 8,
+              "url": "https://t.co/Prjs7OtqbE"
+            },
+            {
+              "display_url": "pic.x.com/Prjs7OtqbE",
+              "end": 31,
+              "expanded_url": "https://x.com/ntmcglnzbzd/status/2127461832390828286/photo/6",
+              "media_key": "3_2127461809309487104",
+              "start": 8,
+              "url": "https://t.co/Prjs7OtqbE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127461832390828286",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127461809309544448"
+          },
+          {
+            "media_key": "3_2127461809313710080"
+          },
+          {
+            "media_key": "3_2127461809313677312"
+          },
+          {
+            "media_key": "3_2127461809317888001"
+          },
+          {
+            "media_key": "3_2127461809347231744"
+          },
+          {
+            "media_key": "3_2127461809309487104"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 2039,
+          "like_count": 67,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我的画没有耐心 https://t.co/Prjs7OtqbE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-06-13T16:59:35.000Z",
+        "description": "人类只是我的兼职",
+        "id": "1801298330624135170",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127644678715744474",
+        "name": "碎碎念生成器",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1801298330624135170/1728453115",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907360928099696640/Ec5iwrMA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 155,
+          "following_count": 112,
+          "like_count": 6274,
+          "listed_count": 0,
+          "media_count": 216,
+          "tweet_count": 2321
+        },
+        "url": "",
+        "username": "hellozj0412",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-17T10:07:30.000Z",
+        "description": "我吝啬表达的墙",
+        "id": "1813515827997712384",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127616713563029747",
+        "name": "1r7c",
+        "pinned_tweet_id": "2073026049022247157",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1813515827997712384/1761251531",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1981458605917229056/b5UKeRJW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 685,
+          "following_count": 78,
+          "like_count": 3000,
+          "listed_count": 3,
+          "media_count": 67,
+          "tweet_count": 333
+        },
+        "url": "",
+        "username": "ntmcglnzbzd",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

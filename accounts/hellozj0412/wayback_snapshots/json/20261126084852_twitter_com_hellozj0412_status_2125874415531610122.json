@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1801298330624135170",
+    "conversation_id": "2125874415531610122",
+    "created_at": "2026-11-26T08:48:52.000Z",
+    "display_text_range": [
+      0,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T09:48:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125874415531610122"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2068639140472569856",
+          "start": 3,
+          "username": "Aqua_mumxx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125874415531610122",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125837585457336513",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Aqua_mumxx: need Hughug"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1801298330624135170",
+        "conversation_id": "2125874415531610122",
+        "created_at": "2026-11-26T08:48:52.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T09:48:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125874415531610122"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2068639140472569856",
+              "start": 3,
+              "username": "Aqua_mumxx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125874415531610122",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125837585457336513",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Aqua_mumxx: need Hughug"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2068639140472569856",
+        "conversation_id": "2125837585457336513",
+        "created_at": "2026-11-26T06:22:31.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T07:22:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125837585457336513"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125837585457336513",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 235,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "need Hughug"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-06-13T16:59:35.000Z",
+        "description": "人类只是我的兼职",
+        "id": "1801298330624135170",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125874415531610122",
+        "name": "碎碎念生成器",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1801298330624135170/1728453115",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907360928099696640/Ec5iwrMA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 152,
+          "following_count": 112,
+          "like_count": 6239,
+          "listed_count": 1,
+          "media_count": 213,
+          "tweet_count": 2300
+        },
+        "url": "",
+        "username": "hellozj0412",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-21T10:18:44.000Z",
+        "description": "大淡若浓\n\n匿名提问箱 https://t.co/BncsVUe3x0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/rubirubi0937/p…",
+                "end": 35,
+                "expanded_url": "https://ngl.link/rubirubi0937/pix",
+                "start": 12,
+                "url": "https://t.co/BncsVUe3x0"
+              }
+            ]
+          }
+        },
+        "id": "2068639140472569856",
+        "is_identity_verified": false,
+        "location": "300m",
+        "most_recent_tweet_id": "2125839849672601681",
+        "name": "麦香芋Pro",
+        "pinned_tweet_id": "2115525716393750714",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2068639140472569856/1792870378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124333854144208896/DaeAUm-w_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 137,
+          "following_count": 96,
+          "like_count": 6245,
+          "listed_count": 0,
+          "media_count": 295,
+          "tweet_count": 3774
+        },
+        "url": "",
+        "username": "Aqua_mumxx",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

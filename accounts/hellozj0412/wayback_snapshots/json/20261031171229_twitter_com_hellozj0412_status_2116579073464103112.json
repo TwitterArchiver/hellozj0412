@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1801298330624135170",
+    "conversation_id": "2116556799600210299",
+    "created_at": "2026-10-31T17:12:29.000Z",
+    "display_text_range": [
+      10,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T18:12:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116579073464103112"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1290117100091002880",
+          "start": 0,
+          "username": "yyqq1217"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116579073464103112",
+    "in_reply_to_user_id": "1290117100091002880",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116556799600210299",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yyqq1217 很正常，人都需要情感陪伴，依赖别人说明有人能让你依赖，这不是很幸福吗☺️"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1801298330624135170",
+        "conversation_id": "2116556799600210299",
+        "created_at": "2026-10-31T17:12:29.000Z",
+        "display_text_range": [
+          10,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T18:12:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116579073464103112"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1290117100091002880",
+              "start": 0,
+              "username": "yyqq1217"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116579073464103112",
+        "in_reply_to_user_id": "1290117100091002880",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116556799600210299",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yyqq1217 很正常，人都需要情感陪伴，依赖别人说明有人能让你依赖，这不是很幸福吗☺️"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1290117100091002880",
+        "conversation_id": "2116556799600210299",
+        "created_at": "2026-10-31T15:43:59.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T16:43:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116556799600210299"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116556799600210299",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 412,
+          "like_count": 16,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我最近有点黏人，感觉自己好烦\n估计还是太孤独了，但是我明明很忙，而且又给自己找了很多事情做……为什么会这样😕"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-06-13T16:59:35.000Z",
+        "description": "人类只是我的兼职",
+        "id": "1801298330624135170",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116579073464103112",
+        "name": "碎碎念生成器",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1801298330624135170/1728453115",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907360928099696640/Ec5iwrMA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 111,
+          "following_count": 112,
+          "like_count": 6120,
+          "listed_count": 1,
+          "media_count": 200,
+          "tweet_count": 2246
+        },
+        "url": "",
+        "username": "hellozj0412",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-08-03T02:47:49.000Z",
+        "description": "🚹/无人在意的角落/感谢关注",
+        "id": "1290117100091002880",
+        "is_identity_verified": false,
+        "location": "🇨🇳南京🔄北京/",
+        "most_recent_tweet_id": "2116556799600210299",
+        "name": "yqyq1217",
+        "pinned_tweet_id": "2108524733251862865",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1290117100091002880/1777300144",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1989894490245795840/Dd6ZLukf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 325,
+          "following_count": 298,
+          "like_count": 15177,
+          "listed_count": 2,
+          "media_count": 86,
+          "tweet_count": 534
+        },
+        "url": "",
+        "username": "yyqq1217",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1801298330624135170",
+    "conversation_id": "2129486235253309575",
+    "created_at": "2026-12-06T12:25:35.000Z",
+    "display_text_range": [
+      11,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T13:25:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129552832651223149"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1290117100091002880",
+          "start": 0,
+          "username": "ducklish7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129552832651223149",
+    "in_reply_to_user_id": "1290117100091002880",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129486235253309575",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ducklish7 婚服晨袍既视感"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1336,
+        "media_key": "3_2129486223127547904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY10b_ubEAAXTEn.jpg",
+        "width": 1004
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1801298330624135170",
+        "conversation_id": "2129486235253309575",
+        "created_at": "2026-12-06T12:25:35.000Z",
+        "display_text_range": [
+          11,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T13:25:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129552832651223149"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1290117100091002880",
+              "start": 0,
+              "username": "ducklish7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129552832651223149",
+        "in_reply_to_user_id": "1290117100091002880",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129486235253309575",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ducklish7 婚服晨袍既视感"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129486223127547904"
+          ]
+        },
+        "author_id": "1290117100091002880",
+        "conversation_id": "2129486235253309575",
+        "created_at": "2026-12-06T08:00:57.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T09:00:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129486235253309575"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/q2TkYzKdK2",
+              "end": 35,
+              "expanded_url": "https://x.com/ducklish7/status/2129486235253309575/photo/1",
+              "media_key": "3_2129486223127547904",
+              "start": 12,
+              "url": "https://t.co/q2TkYzKdK2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129486235253309575",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129486223127547904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1327,
+          "like_count": 59,
+          "quote_count": 0,
+          "reply_count": 12,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这个睡袍真喜庆吧！🤯🔴 https://t.co/q2TkYzKdK2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-06-13T16:59:35.000Z",
+        "description": "人类只是我的兼职",
+        "id": "1801298330624135170",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129552832651223149",
+        "name": "碎碎念生成器",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1801298330624135170/1728453115",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907360928099696640/Ec5iwrMA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 179,
+          "following_count": 112,
+          "like_count": 6308,
+          "listed_count": 0,
+          "media_count": 223,
+          "tweet_count": 2365
+        },
+        "url": "",
+        "username": "hellozj0412",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-08-03T02:47:49.000Z",
+        "description": "男/无人在意的角落/感谢关注\n不定期掉落老婆文学/小三文学/姐狗文学\n\nhttps://t.co/iqo9rkQjBh",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yyqq12171",
+                "end": 59,
+                "expanded_url": "https://ngl.link/yyqq12171",
+                "start": 36,
+                "url": "https://t.co/iqo9rkQjBh"
+              }
+            ]
+          }
+        },
+        "id": "1290117100091002880",
+        "is_identity_verified": false,
+        "location": "南京和北京",
+        "most_recent_tweet_id": "2129534634845479022",
+        "name": "JeffTi.",
+        "pinned_tweet_id": "2125590923975577839",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1290117100091002880/1777300144",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125232090786705408/ZioKbZT4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 473,
+          "following_count": 370,
+          "like_count": 17504,
+          "listed_count": 2,
+          "media_count": 108,
+          "tweet_count": 589
+        },
+        "url": "",
+        "username": "ducklish7",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

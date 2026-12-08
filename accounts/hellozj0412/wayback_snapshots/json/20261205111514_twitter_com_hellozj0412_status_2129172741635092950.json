@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1801298330624135170",
+    "conversation_id": "2128854318220714006",
+    "created_at": "2026-12-05T11:15:14.000Z",
+    "display_text_range": [
+      14,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T12:15:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129172741635092950"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1483612666207752194",
+          "start": 0,
+          "username": "Sky_lu_eater"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129172741635092950",
+    "in_reply_to_user_id": "1483612666207752194",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129044803094721016",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Sky_lu_eater 是鱼嘴，为什么想哭啊，很怀念吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1801298330624135170",
+        "conversation_id": "2128854318220714006",
+        "created_at": "2026-12-05T11:15:14.000Z",
+        "display_text_range": [
+          14,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T12:15:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129172741635092950"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1483612666207752194",
+              "start": 0,
+              "username": "Sky_lu_eater"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129172741635092950",
+        "in_reply_to_user_id": "1483612666207752194",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129044803094721016",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sky_lu_eater 是鱼嘴，为什么想哭啊，很怀念吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1483612666207752194",
+        "conversation_id": "2128854318220714006",
+        "created_at": "2026-12-05T02:46:51.000Z",
+        "display_text_range": [
+          13,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T03:46:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129044803094721016"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1801298330624135170",
+              "start": 0,
+              "username": "hellozj0412"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129044803094721016",
+        "in_reply_to_user_id": "1801298330624135170",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128854318220714006",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hellozj0412 这是鱼嘴吗？看到这熟悉的景象，好想哭"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-06-13T16:59:35.000Z",
+        "description": "人类只是我的兼职",
+        "id": "1801298330624135170",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129172741635092950",
+        "name": "碎碎念生成器",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1801298330624135170/1728453115",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907360928099696640/Ec5iwrMA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 173,
+          "following_count": 112,
+          "like_count": 6288,
+          "listed_count": 0,
+          "media_count": 222,
+          "tweet_count": 2348
+        },
+        "url": "",
+        "username": "hellozj0412",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-19T01:30:14.000Z",
+        "description": "一只脱离了低俗和高尚趣味的高级动物",
+        "id": "1483612666207752194",
+        "is_identity_verified": false,
+        "location": "Beijing",
+        "most_recent_tweet_id": "2129107145220395094",
+        "name": "SkyBluewater",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1483612666207752194/1728360456",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1517148426739208192/jI8NON6D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 123,
+          "like_count": 505,
+          "listed_count": 2,
+          "media_count": 5,
+          "tweet_count": 26
+        },
+        "url": "",
+        "username": "Sky_lu_eater",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

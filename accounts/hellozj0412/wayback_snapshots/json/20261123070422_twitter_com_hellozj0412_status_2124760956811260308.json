@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124760931234373632"
+      ]
+    },
+    "author_id": "1801298330624135170",
+    "conversation_id": "2124725135697735866",
+    "created_at": "2026-11-23T07:04:22.000Z",
+    "display_text_range": [
+      12,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T08:04:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124760956811260308"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2068639140472569856",
+          "start": 0,
+          "username": "Aqua_mumxx"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/FsRQ9GpTb8",
+          "end": 40,
+          "expanded_url": "https://x.com/hellozj0412/status/2124760956811260308/photo/1",
+          "media_key": "3_2124760931234373632",
+          "start": 17,
+          "url": "https://t.co/FsRQ9GpTb8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124760956811260308",
+    "in_reply_to_user_id": "2068639140472569856",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124760931234373632"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124756947073433899",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Aqua_mumxx 这俩混合 https://t.co/FsRQ9GpTb8"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2124760931234373632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXyqzzraYAAAMq9.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124760931234373632"
+          ]
+        },
+        "author_id": "1801298330624135170",
+        "conversation_id": "2124725135697735866",
+        "created_at": "2026-11-23T07:04:22.000Z",
+        "display_text_range": [
+          12,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T08:04:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124760956811260308"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2068639140472569856",
+              "start": 0,
+              "username": "Aqua_mumxx"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/FsRQ9GpTb8",
+              "end": 40,
+              "expanded_url": "https://x.com/hellozj0412/status/2124760956811260308/photo/1",
+              "media_key": "3_2124760931234373632",
+              "start": 17,
+              "url": "https://t.co/FsRQ9GpTb8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124760956811260308",
+        "in_reply_to_user_id": "2068639140472569856",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124760931234373632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124756947073433899",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Aqua_mumxx 这俩混合 https://t.co/FsRQ9GpTb8"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2068639140472569856",
+        "conversation_id": "2124725135697735866",
+        "created_at": "2026-11-23T06:48:26.000Z",
+        "display_text_range": [
+          13,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T07:48:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124756947073433899"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1801298330624135170",
+              "start": 0,
+              "username": "hellozj0412"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124756947073433899",
+        "in_reply_to_user_id": "1801298330624135170",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124725135697735866",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hellozj0412 什么产品"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-06-13T16:59:35.000Z",
+        "description": "人类只是我的兼职",
+        "id": "1801298330624135170",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124760956811260308",
+        "name": "碎碎念生成器",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1801298330624135170/1728453115",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907360928099696640/Ec5iwrMA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 153,
+          "following_count": 111,
+          "like_count": 6232,
+          "listed_count": 1,
+          "media_count": 213,
+          "tweet_count": 2298
+        },
+        "url": "",
+        "username": "hellozj0412",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-21T10:18:44.000Z",
+        "description": "懵懵人\n\n匿名提问箱 https://t.co/BncsVUe3x0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/rubirubi0937/p…",
+                "end": 34,
+                "expanded_url": "https://ngl.link/rubirubi0937/pix",
+                "start": 11,
+                "url": "https://t.co/BncsVUe3x0"
+              }
+            ]
+          }
+        },
+        "id": "2068639140472569856",
+        "is_identity_verified": false,
+        "location": "300m",
+        "most_recent_tweet_id": "2124757800140345430",
+        "name": "麦香芋Pro",
+        "pinned_tweet_id": "2115525716393750714",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2068639140472569856/1792870378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124333854144208896/DaeAUm-w_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 131,
+          "following_count": 90,
+          "like_count": 6017,
+          "listed_count": 0,
+          "media_count": 289,
+          "tweet_count": 3705
+        },
+        "url": "",
+        "username": "Aqua_mumxx",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

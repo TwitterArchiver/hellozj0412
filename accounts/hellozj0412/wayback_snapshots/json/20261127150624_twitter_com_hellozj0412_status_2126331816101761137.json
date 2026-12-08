@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1801298330624135170",
+    "conversation_id": "2125986049814085762",
+    "created_at": "2026-11-27T15:06:24.000Z",
+    "display_text_range": [
+      11,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T16:06:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126331816101761137"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1290117100091002880",
+          "start": 0,
+          "username": "ducklish7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126331816101761137",
+    "in_reply_to_user_id": "1290117100091002880",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125986049814085762",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ducklish7 北京到底有什么在"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1801298330624135170",
+        "conversation_id": "2125986049814085762",
+        "created_at": "2026-11-27T15:06:24.000Z",
+        "display_text_range": [
+          11,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T16:06:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126331816101761137"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1290117100091002880",
+              "start": 0,
+              "username": "ducklish7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126331816101761137",
+        "in_reply_to_user_id": "1290117100091002880",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125986049814085762",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ducklish7 北京到底有什么在"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1290117100091002880",
+        "conversation_id": "2125986049814085762",
+        "created_at": "2026-11-26T16:12:27.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T17:12:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125986049814085762"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125986049814085762",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1613,
+          "like_count": 42,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "好难过…我好想回南京。我好想回家😭😭😭😭😭😭😭😭"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-06-13T16:59:35.000Z",
+        "description": "人类只是我的兼职",
+        "id": "1801298330624135170",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126331816101761137",
+        "name": "碎碎念生成器",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1801298330624135170/1728453115",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907360928099696640/Ec5iwrMA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 151,
+          "following_count": 112,
+          "like_count": 6250,
+          "listed_count": 1,
+          "media_count": 216,
+          "tweet_count": 2307
+        },
+        "url": "",
+        "username": "hellozj0412",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-08-03T02:47:49.000Z",
+        "description": "男/无人在意的角落/感谢关注\n不定期掉落老婆文学/小三文学/姐狗文学",
+        "id": "1290117100091002880",
+        "is_identity_verified": false,
+        "location": "南京和北京",
+        "most_recent_tweet_id": "2126330320052162867",
+        "name": "JeffTi.",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1290117100091002880/1777300144",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125232090786705408/ZioKbZT4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 390,
+          "following_count": 337,
+          "like_count": 16144,
+          "listed_count": 2,
+          "media_count": 96,
+          "tweet_count": 544
+        },
+        "url": "",
+        "username": "ducklish7",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

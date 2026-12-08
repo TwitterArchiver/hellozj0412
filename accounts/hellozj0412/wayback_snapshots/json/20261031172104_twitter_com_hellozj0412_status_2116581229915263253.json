@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1801298330624135170",
+    "conversation_id": "2116581229915263253",
+    "created_at": "2026-10-31T17:21:04.000Z",
+    "display_text_range": [
+      0,
+      124
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T18:21:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116581229915263253"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/young852560/st…",
+          "end": 148,
+          "expanded_url": "https://twitter.com/young852560/status/2116368562747277557",
+          "start": 125,
+          "url": "https://t.co/mxcqJKljpz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116581229915263253",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116368562747277557",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "当很多艰难来临想要退却的时刻、脑子里只有两个人在说话，小时候的我看着现在的我眼睛亮亮的仰头：“好棒，你真的成为了我想象的模样”，未来的我温柔的充满希冀又十分坚定的回头看我：“一切困难都把你带向我，现在拉住我的手，往前看都是美好”\n这些都给我很大力量 https://t.co/mxcqJKljpz"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 388,
+        "media_key": "3_2116202610734837762",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV5DD_WasAIR1IA.png",
+        "width": 690
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1801298330624135170",
+        "conversation_id": "2116581229915263253",
+        "created_at": "2026-10-31T17:21:04.000Z",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T18:21:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116581229915263253"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/young852560/st…",
+              "end": 148,
+              "expanded_url": "https://twitter.com/young852560/status/2116368562747277557",
+              "start": 125,
+              "url": "https://t.co/mxcqJKljpz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116581229915263253",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116368562747277557",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "当很多艰难来临想要退却的时刻、脑子里只有两个人在说话，小时候的我看着现在的我眼睛亮亮的仰头：“好棒，你真的成为了我想象的模样”，未来的我温柔的充满希冀又十分坚定的回头看我：“一切困难都把你带向我，现在拉住我的手，往前看都是美好”\n这些都给我很大力量 https://t.co/mxcqJKljpz"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116202610734837762"
+          ]
+        },
+        "author_id": "1999426877119942656",
+        "conversation_id": "2116368562747277557",
+        "created_at": "2026-10-31T03:16:00.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T04:16:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116368562747277557"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/l8Hn1HXdOk",
+              "end": 40,
+              "expanded_url": "https://x.com/Young852560/status/2116368562747277557/photo/1",
+              "media_key": "3_2116202610734837762",
+              "start": 17,
+              "url": "https://t.co/l8Hn1HXdOk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116368562747277557",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116202610734837762"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 307,
+          "impression_count": 42543,
+          "like_count": 2088,
+          "quote_count": 12,
+          "reply_count": 66,
+          "retweet_count": 220
+        },
+        "reply_settings": "everyone",
+        "text": "这世界上只有两个人真正在注意着你 https://t.co/l8Hn1HXdOk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-06-13T16:59:35.000Z",
+        "description": "人类只是我的兼职",
+        "id": "1801298330624135170",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116581229915263253",
+        "name": "碎碎念生成器",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1801298330624135170/1728453115",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907360928099696640/Ec5iwrMA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 111,
+          "following_count": 112,
+          "like_count": 6125,
+          "listed_count": 1,
+          "media_count": 200,
+          "tweet_count": 2249
+        },
+        "url": "",
+        "username": "hellozj0412",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-12T10:31:53.000Z",
+        "description": "女交易员｜币圈九年\n专注比特币、黄金、美股盘面解析\n用 K 线读懂资本博弈，过滤市场消息噪音\nTG 交流群：https://t.co/NI7c0Pkqif",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+83bizNZ6AeJjZ…",
+                "end": 77,
+                "expanded_url": "https://t.me/+83bizNZ6AeJjZmI9",
+                "start": 54,
+                "url": "https://t.co/NI7c0Pkqif"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/coolyangg",
+                "end": 23,
+                "expanded_url": "https://t.me/coolyangg",
+                "start": 0,
+                "url": "https://t.co/fGjDuL98HA"
+              }
+            ]
+          }
+        },
+        "id": "1999426877119942656",
+        "is_identity_verified": false,
+        "location": "咨询&合作👉",
+        "most_recent_tweet_id": "2116547491848184107",
+        "name": "Young",
+        "pinned_tweet_id": "2114326444814090515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1999426877119942656/1786734180",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087461627507671040/1X3C9As7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37031,
+          "following_count": 12259,
+          "like_count": 1650,
+          "listed_count": 53,
+          "media_count": 2243,
+          "tweet_count": 5762
+        },
+        "url": "https://t.co/fGjDuL98HA",
+        "username": "Young852560",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
